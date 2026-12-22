@@ -1,0 +1,8 @@
+{
+  "ID": "1",
+  "Title": "Verify Login Page",
+  "Precondtions": "Open login form",
+  "Steps": "Open website, Click on Login, Enter Details, Click Submit",
+  "Expected Result": "Successful login",
+  "Actual Result": "Wrong Password"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "ID": "1",
+    "Title": "Verify Login Page",
+    "Precondtions": "Open login form",
+    "Steps": "Open website, Click on Login, Enter Details, Click Submit",
+    "Expected Result": "Successful login",
+    "Actual Result": "Wrong Password"
+  },
+  {
+    "ID": "2",
+    "Title": "Verify Logout Page",
+    "Precondtions": "Open logout form",
+    "Steps": "Open website, Click on Logout, Enter Details, Click Submit",
+    "Expected Result": "Successful logout",
+    "Actual Result": "Wrong Password"
+  }
+]
