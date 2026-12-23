@@ -58,3 +58,5 @@ accuracy = (correct / total) * 100
 print(f"Correct: {correct}")
 print(f"Total: {total}")
 print(f"Accuracy: {accuracy}%")
+
+

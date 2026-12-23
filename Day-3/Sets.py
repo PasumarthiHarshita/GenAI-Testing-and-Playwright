@@ -5,3 +5,4 @@ print(planned)
 print(executed)
 print(planned - executed)
 print(len(executed) / len(planned))
+

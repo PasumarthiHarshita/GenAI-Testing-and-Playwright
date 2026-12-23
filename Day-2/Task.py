@@ -6,6 +6,7 @@ print(str1.strip().upper())
 str2 = "BUG-2026-0457"
 print(str2[0:3])
 
+
 # 3
 results = ["Pass", "Fail", "Pass", "Pass", "Pass", "Fail"]
 print(f"Pass Count: {results.count("Pass")}")
